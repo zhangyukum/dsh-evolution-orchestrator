@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540">
+  <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1220"/><stop offset="1" stop-color="#13233f"/></linearGradient></defs>
+  <rect width="960" height="540" rx="22" fill="url(#bg)"/>
+  <text x="48" y="68" fill="#f8fafc" font-size="30" font-weight="700" font-family="Segoe UI, Microsoft YaHei, sans-serif">dsh-evolution-orchestrator</text>
+  <text x="48" y="100" fill="#94a3b8" font-size="16" font-family="Segoe UI, Microsoft YaHei, sans-serif">自进化总控桥 · 体系红项自动挂账任务栏 → 复验销项</text>
+  <rect x="48" y="130" width="250" height="330" rx="16" fill="#0f172a" stroke="#1e293b" stroke-width="2"/>
+  <text x="70" y="166" fill="#fca5a5" font-size="16" font-weight="700" font-family="Microsoft YaHei, sans-serif">体系红项来源</text>
+  <text x="70" y="204" fill="#e2e8f0" font-size="14" font-family="Microsoft YaHei, sans-serif">● 地基体检红项</text>
+  <text x="70" y="240" fill="#e2e8f0" font-size="14" font-family="Microsoft YaHei, sans-serif">● 系统自检 FAIL</text>
+  <text x="70" y="276" fill="#e2e8f0" font-size="14" font-family="Microsoft YaHei, sans-serif">● 每日验收单红项</text>
+  <text x="70" y="312" fill="#e2e8f0" font-size="14" font-family="Microsoft YaHei, sans-serif">● 自治告警 alerts</text>
+  <text x="70" y="348" fill="#e2e8f0" font-size="14" font-family="Microsoft YaHei, sans-serif">● 自主决策复验仍红</text>
+  <path d="M312 295 H420" stroke="#38bdf8" stroke-width="4" stroke-linecap="round"/>
+  <polygon points="420,283 440,295 420,307" fill="#38bdf8"/>
+  <rect x="452" y="130" width="460" height="330" rx="16" fill="#0f172a" stroke="#1e293b" stroke-width="2"/>
+  <text x="476" y="166" fill="#f8fafc" font-size="16" font-weight="700" font-family="Microsoft YaHei, sans-serif">任务栏账本（自动挂账 / 自动销项）</text>
+  <circle cx="492" cy="214" r="8" fill="#ef4444"/>
+  <text x="512" y="220" fill="#fca5a5" font-size="14" font-weight="600" font-family="Microsoft YaHei, sans-serif">[自进化] [地基] DSH 进程超限  t00xx</text>
+  <circle cx="492" cy="262" r="8" fill="#ef4444"/>
+  <text x="512" y="268" fill="#fca5a5" font-size="14" font-weight="600" font-family="Microsoft YaHei, sans-serif">[自进化] [自检] 地基体检有红  t00xx</text>
+  <text x="512" y="322" fill="#64748b" font-size="13" font-family="Microsoft YaHei, sans-serif">evo_recheck：红项消除 → ✓ 自动打钩销项</text>
+  <text x="512" y="356" fill="#64748b" font-size="13" font-family="Microsoft YaHei, sans-serif">红项重现 → 同一任务重开，不重复建</text>
+  <text x="512" y="390" fill="#64748b" font-size="13" font-family="Microsoft YaHei, sans-serif">暂停中任务保留等您意见，不擅自消项</text>
+  <text x="48" y="514" fill="#64748b" font-size="12" font-family="Microsoft YaHei, sans-serif">只读报告 + 写任务栏 ｜ 纯本地零依赖 ｜ 4 工具 evo_scan / evo_sync / evo_recheck / evo_status</text>
+</svg>

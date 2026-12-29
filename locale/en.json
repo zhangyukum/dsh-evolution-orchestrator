@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Self-evolution orchestrator · red-item bridge",
+    "description": "Scans configurable system health reports (foundation check / self-check / daily acceptance / autonomy alerts / decision log) for red items, auto-creates or updates red-dot [self-evolution] tasks in the taskbar ledger with dedupe, and auto-closes them once re-verification shows the red items are gone. Optional periodic scan; local-only.",
+    "detail": "docs/DETAIL.md"
+  }
+}

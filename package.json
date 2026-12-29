@@ -1,0 +1,58 @@
+{
+  "name": "dsh-evolution-orchestrator",
+  "version": "1.0.0",
+  "description": "Self-evolution orchestrator bridge for DeepSeek Harness (DSH): scans configurable system health reports for red items, auto-creates/updates red-dot tasks in the taskbar ledger (deduped), and auto-closes them when the red items are re-verified gone. 自进化总控桥：扫描可配置的体系体检/自检/验收/告警报告红项，自动在任务栏生成/更新标红任务，红项消除后自动打钩销项；纯本地，只读报告+写任务栏，不改阈值、不自动下单。",
+  "type": "module",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "locale",
+    "docs",
+    "icon.svg",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md",
+    "screenshots.json",
+    "assets"
+  ],
+  "keywords": [
+    "dsh",
+    "deepseek-harness",
+    "plugin",
+    "evolution",
+    "orchestrator",
+    "taskbar",
+    "red-items",
+    "self-healing",
+    "workflow",
+    "自进化",
+    "红项",
+    "任务桥"
+  ],
+  "license": "MIT",
+  "author": "煜坤仁兄",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/zhangyukum/dsh-evolution-orchestrator"
+  },
+  "homepage": "https://github.com/zhangyukum/dsh-evolution-orchestrator#readme",
+  "bugs": {
+    "url": "https://github.com/zhangyukum/dsh-evolution-orchestrator/issues"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "engines": {
+    "dsh": ">=0.4.0-rc.1 <0.5.0-0",
+    "node": ">=18"
+  }
+}

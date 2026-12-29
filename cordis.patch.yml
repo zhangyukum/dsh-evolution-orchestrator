@@ -1,0 +1,4 @@
+- insert:
+    - id: evolution-orchestrator
+      name: dsh-evolution-orchestrator
+      config: {}
